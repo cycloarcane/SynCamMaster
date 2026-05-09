@@ -1,9 +1,9 @@
 decord>=0.6.0
-torch==2.1.0
+torch==2.8.0
 torchvision==0.16.0
 pytorchvideo==0.1.5
 xformers
-transformers==4.42.4
+transformers==5.0.0rc3
 huggingface-hub>=0.23.0
 pillow
 chainlit>=1.0
